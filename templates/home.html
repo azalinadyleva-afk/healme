@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealMe | Главная</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Свой стиль -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="home-body">
+  <!-- ======= Навигация ======= -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top px-4 py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white fs-3" href="#">
+        <i class="bi bi-heart-pulse-fill text-danger me-2"></i> HealMe
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center gap-2">
+          <li class="nav-item"><a href="home.html" class="nav-link active text-white fw-semibold">Главная</a></li>
+          <li class="nav-item"><a href="doctors.html" class="nav-link text-white fw-semibold">Врачи</a></li>
+          <li class="nav-item"><a href="appointments.html" class="nav-link text-white fw-semibold">Мои записи</a></li>
+          <li class="nav-item"><a href="profile.html" class="nav-link text-white fw-semibold">Профиль</a></li>
+          <li class="nav-item">
+            <a href="index.html" class="btn btn-danger rounded-pill px-4 py-2 ms-lg-3 fw-semibold">
+              Выйти
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ======= Герой-секция ======= -->
+  <section class="hero-section d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-3 fade-in">Добро пожаловать в HealMe</h1>
+      <p class="lead mb-4 fade-in-delay">
+        Заботьтесь о своём здоровье с лучшими специалистами — удобно, быстро и безопасно 💙
+      </p>
+      <a href="doctors.html" class="btn btn-light btn-lg rounded-pill px-5 shadow-sm fade-in-delay">
+        Найти врача <i class="bi bi-arrow-right-circle ms-2"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ======= Карточки ======= -->
+  <div class="container mt-5 pt-4">
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="card home-card h-100 text-center">
+          <div class="card-body">
+            <i class="bi bi-person-vcard display-4 text-primary mb-3"></i>
+            <h5 class="card-title fw-bold">Наши врачи</h5>
+            <p class="card-text text-muted">Просмотрите список врачей и выберите подходящего специалиста.</p>
+            <a href="doctors.html" class="btn btn-outline-primary rounded-pill">Смотреть врачей</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card home-card h-100 text-center">
+          <div class="card-body">
+            <i class="bi bi-calendar-check display-4 text-success mb-3"></i>
+            <h5 class="card-title fw-bold">Мои записи</h5>
+            <p class="card-text text-muted">Проверяйте предстоящие приёмы и историю посещений.</p>
+            <a href="appointments.html" class="btn btn-outline-success rounded-pill">Перейти к записям</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card home-card h-100 text-center">
+          <div class="card-body">
+            <i class="bi bi-person-circle display-4 text-info mb-3"></i>
+            <h5 class="card-title fw-bold">Профиль</h5>
+            <p class="card-text text-muted">Редактируйте свои данные и настройки аккаунта.</p>
+            <a href="profile.html" class="btn btn-outline-info rounded-pill">Перейти в профиль</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= Подвал ======= -->
+  <footer class="text-center text-white mt-5 py-4 small">
+    <p class="mb-0 opacity-75">© 2025 HealMe — заботимся о вашем здоровье каждый день ❤️</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
